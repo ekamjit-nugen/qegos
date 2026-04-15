@@ -1,12 +1,12 @@
 {
   "name": "@nugen/analytics-engine",
   "version": "1.0.0",
-  "description": "Tier 1 — Admin analytics dashboard: widgets, caching, read-replica routing, export",
+  "description": "Tier 1 \u2014 Admin analytics dashboard: widgets, caching, read-replica routing, export",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc"
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc"
   },
   "peerDependencies": {
     "express": "^4.19.0",
@@ -14,7 +14,13 @@
     "mongoose": "^8.0.0",
     "ioredis": "^5.3.0"
   },
-  "keywords": ["nugen", "analytics", "dashboard", "reporting", "caching"],
+  "keywords": [
+    "nugen",
+    "analytics",
+    "dashboard",
+    "reporting",
+    "caching"
+  ],
   "author": "Nugen IT Services",
   "license": "UNLICENSED"
 }

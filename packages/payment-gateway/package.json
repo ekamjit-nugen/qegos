@@ -1,12 +1,12 @@
 {
   "name": "@nugen/payment-gateway",
   "version": "1.0.0",
-  "description": "Gateway abstraction (Stripe, Payzoo), idempotency, webhooks, refunds, GST — product-agnostic payment package",
+  "description": "Gateway abstraction (Stripe, Payzoo), idempotency, webhooks, refunds, GST \u2014 product-agnostic payment package",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc",
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc",
     "test": "jest"
   },
   "dependencies": {
@@ -25,7 +25,15 @@
   "devDependencies": {
     "@types/uuid": "^9.0.8"
   },
-  "keywords": ["payment", "stripe", "payzoo", "gateway", "webhooks", "idempotency", "gst"],
+  "keywords": [
+    "payment",
+    "stripe",
+    "payzoo",
+    "gateway",
+    "webhooks",
+    "idempotency",
+    "gst"
+  ],
   "author": "Nugen IT Services",
   "license": "UNLICENSED"
 }

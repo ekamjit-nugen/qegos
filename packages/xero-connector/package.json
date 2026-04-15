@@ -1,12 +1,12 @@
 {
   "name": "@nugen/xero-connector",
   "version": "1.0.0",
-  "description": "Xero accounting integration — OAuth 2.0, contact/invoice/payment sync, rate limiting, reconciliation",
+  "description": "Xero accounting integration \u2014 OAuth 2.0, contact/invoice/payment sync, rate limiting, reconciliation",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc",
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc",
     "test": "jest"
   },
   "dependencies": {
@@ -21,7 +21,15 @@
     "ioredis": "^5.4.0",
     "mongoose": "^8.0.0"
   },
-  "keywords": ["xero", "accounting", "oauth", "invoice", "payment", "gst", "australian"],
+  "keywords": [
+    "xero",
+    "accounting",
+    "oauth",
+    "invoice",
+    "payment",
+    "gst",
+    "australian"
+  ],
   "author": "Nugen IT Services",
   "license": "UNLICENSED"
 }
