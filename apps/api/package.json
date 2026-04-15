@@ -5,10 +5,10 @@
   "main": "dist/server.js",
   "types": "dist/server.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc",
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
-    "start": "node dist/server.js",
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "start": "node init && node dist/server.js",
     "test": "jest",
     "seed": "ts-node-dev --transpile-only src/database/seed.ts"
   },

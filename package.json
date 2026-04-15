@@ -2,15 +2,15 @@
   "name": "qegos",
   "version": "0.1.0",
   "private": true,
-  "description": "QEGOS — Tax preparation, filing, and client management platform for the Australian market",
+  "description": "QEGOS \u2014 Tax preparation, filing, and client management platform for the Australian market",
   "workspaces": [
     "packages/*",
     "apps/*"
   ],
   "scripts": {
-    "build": "tsc --build",
-    "build:clean": "tsc --build --clean && tsc --build",
-    "dev": "npm run dev --workspace=apps/api",
+    "build": "node init && tsc --build",
+    "build:clean": "node init && tsc --build --clean && tsc --build",
+    "dev": "node init && npm run dev --workspace=apps/api",
     "lint": "eslint . --ext .ts,.tsx",
     "lint:fix": "eslint . --ext .ts,.tsx --fix",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",

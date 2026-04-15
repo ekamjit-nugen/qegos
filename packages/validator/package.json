@@ -5,8 +5,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc",
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc",
     "test": "jest"
   },
   "dependencies": {
@@ -16,7 +16,11 @@
   "peerDependencies": {
     "@nugen/error-handler": "^1.0.0"
   },
-  "keywords": ["validator", "express", "australian-tax"],
+  "keywords": [
+    "validator",
+    "express",
+    "australian-tax"
+  ],
   "author": "Nugen IT Services",
   "license": "UNLICENSED"
 }

@@ -1,12 +1,12 @@
 {
   "name": "@nugen/auth",
   "version": "1.0.0",
-  "description": "JWT, refresh rotation, OTP, MFA, session management — product-agnostic auth package",
+  "description": "JWT, refresh rotation, OTP, MFA, session management \u2014 product-agnostic auth package",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "build:clean": "rm -rf dist && tsc",
+    "build": "node init && tsc",
+    "build:clean": "node init && rm -rf dist && tsc",
     "test": "jest"
   },
   "dependencies": {
@@ -25,7 +25,12 @@
     "@types/jsonwebtoken": "^9.0.6",
     "@types/qrcode": "^1.5.5"
   },
-  "keywords": ["auth", "jwt", "mfa", "otp"],
+  "keywords": [
+    "auth",
+    "jwt",
+    "mfa",
+    "otp"
+  ],
   "author": "Nugen IT Services",
   "license": "UNLICENSED"
 }
